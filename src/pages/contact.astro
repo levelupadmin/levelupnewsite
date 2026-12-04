@@ -1,0 +1,53 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { SiteNavbar, SiteFooter } from "@/components/SiteChrome";
+import { breadcrumbJsonLd } from "@/lib/structuredData";
+import { SITE_URL } from "@/lib/constants";
+
+const title = "Contact LevelUp Learning and the Forge";
+const description =
+  "Email, WhatsApp and office address for LevelUp Learning and the Forge residencies, run by LevelUp Edu Pvt Ltd, Chennai.";
+const contactJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  name: "Contact LevelUp Learning",
+  url: `${SITE_URL}/contact`,
+  mainEntity: { "@id": `${SITE_URL}/#organization` },
+};
+const breadcrumb = breadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Contact", path: "/contact" },
+]);
+---
+
+<BaseLayout title={title} description={description} path="/contact" jsonLd={[contactJsonLd, breadcrumb]}>
+  <SiteNavbar client:load />
+  <main id="main-content" class="mx-auto max-w-3xl px-6 pb-24 pt-32 md:px-10 md:pt-40">
+    <h1 class="text-4xl font-semibold tracking-[-0.03em] text-foreground md:text-5xl">Contact us</h1>
+    <p class="mt-6 text-lg leading-relaxed text-foreground/70">
+      For questions about a program, a payment, an interview slot or a refund, write to us or message us on WhatsApp. A person on our team replies.
+    </p>
+    <dl class="mt-10 divide-y divide-border/60 border-y border-border/60">
+      <div class="grid gap-1 py-4 md:grid-cols-[180px_1fr] md:gap-6">
+        <dt class="text-sm text-foreground/50">Email</dt>
+        <dd><a class="underline" href="mailto:support@leveluplearning.in">support@leveluplearning.in</a></dd>
+      </div>
+      <div class="grid gap-1 py-4 md:grid-cols-[180px_1fr] md:gap-6">
+        <dt class="text-sm text-foreground/50">WhatsApp</dt>
+        <dd><a class="underline" href="https://api.whatsapp.com/send?phone=919791520177&text=Hi" rel="noopener">+91 97915 20177</a></dd>
+      </div>
+      <div class="grid gap-1 py-4 md:grid-cols-[180px_1fr] md:gap-6">
+        <dt class="text-sm text-foreground/50">Office</dt>
+        <dd>7th floor, City Towers, Sir Thyagaraya Rd, next to Kasi Arcade, T. Nagar, Chennai, Tamil Nadu 600017</dd>
+      </div>
+      <div class="grid gap-1 py-4 md:grid-cols-[180px_1fr] md:gap-6">
+        <dt class="text-sm text-foreground/50">Registered office</dt>
+        <dd>LevelUp Edu Pvt Ltd, Old no.9 New no.17, Seethammal Rd, Alwarpet, Chennai, Tamil Nadu 600018</dd>
+      </div>
+    </dl>
+    <p class="mt-8 leading-relaxed text-foreground/70">
+      Forge applicants: if an interview slot was missed or a fee needs to be refunded, email us with the name and phone number you applied with and we will sort it out. Our refund rules are on the <a class="underline" href="/refund-policy">refund policy</a> page. Who runs the company is on the <a class="underline" href="/about">about page</a>.
+    </p>
+  </main>
+  <SiteFooter client:idle />
+</BaseLayout>

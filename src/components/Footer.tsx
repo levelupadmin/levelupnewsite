@@ -14,12 +14,13 @@ const footerLinks = {
     { label: "Student Stories", href: "/student-stories" },
   ],
   Company: [
+    { label: "About", href: "/about" },
     { label: "Careers", href: "/careers" },
     { label: "Blog", href: "/blog" },
   ],
   Support: [
     { label: "FAQs", href: "/#faq" },
-    { label: "Contact Us", href: "https://api.whatsapp.com/send?phone=919791520177&text=Hi" },
+    { label: "Contact Us", href: "/contact" },
     { label: "Terms", href: "/terms" },
     { label: "Privacy Policy", href: "/privacy-policy" },
   ],

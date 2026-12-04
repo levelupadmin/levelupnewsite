@@ -1,0 +1,85 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { SiteNavbar, SiteFooter } from "@/components/SiteChrome";
+import { breadcrumbJsonLd } from "@/lib/structuredData";
+import { SITE_URL } from "@/lib/constants";
+
+const title = "About LevelUp Learning and the Forge | Who runs it";
+const description =
+  "LevelUp Learning is a Chennai company founded by Rahul Reddy, run by LevelUp Edu Pvt Ltd since 2021. It runs the Forge residencies for creators, writers and filmmakers.";
+
+const aboutJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  name: "About LevelUp Learning",
+  url: `${SITE_URL}/about`,
+  description,
+  mainEntity: { "@id": `${SITE_URL}/#organization` },
+};
+const breadcrumb = breadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "About", path: "/about" },
+]);
+
+const facts = [
+  ["Company", "LevelUp Edu Pvt Ltd, trading as LevelUp Learning"],
+  ["Founder", "Rahul Reddy (also known as Rahul Srinivas)"],
+  ["Incorporated", "4 February 2021, Chennai, Tamil Nadu"],
+  ["CIN", "U85499TN2021PTC141151"],
+  ["Registered office", "Old no.9 New no.17, Seethammal Rd, Alwarpet, Chennai, Tamil Nadu 600018"],
+  ["Office", "7th floor, City Towers, Sir Thyagaraya Rd, T. Nagar, Chennai, Tamil Nadu 600017"],
+  ["Email", "support@leveluplearning.in"],
+];
+
+const programs = [
+  ["Forge Creators", "A 12-day residency for founders and creators: 5 days online, then 7 days in person, making real content with working creators.", "https://creators.forgebylevelup.com/"],
+  ["Forge Writing", "A 6-day residential writing retreat with working writers and screenwriters.", "https://creators.forgebylevelup.com/writing"],
+  ["Forge Filmmaking", "Online sessions, then 8 days at one resort where each of 24 filmmakers writes, directs and edits their own short film.", "https://creators.forgebylevelup.com/filmmaking"],
+];
+---
+
+<BaseLayout title={title} description={description} path="/about" jsonLd={[aboutJsonLd, breadcrumb]}>
+  <SiteNavbar client:load />
+  <main id="main-content" class="mx-auto max-w-3xl px-6 pb-24 pt-32 md:px-10 md:pt-40">
+    <h1 class="text-4xl font-semibold tracking-[-0.03em] text-foreground md:text-5xl">Who runs LevelUp Learning and the Forge</h1>
+    <p class="mt-6 text-lg leading-relaxed text-foreground/70">
+      LevelUp Learning is a creative education company based in Chennai. It was founded by Rahul Reddy and is run by LevelUp Edu Pvt Ltd, a private limited company incorporated in 2021. It runs online masterclasses with working filmmakers and creators, and the Forge: week-long residencies where people learn a skill by making real work with mentors and a small group of peers.
+    </p>
+
+    <h2 class="mt-14 text-2xl font-semibold text-foreground">The founder</h2>
+    <p class="mt-4 leading-relaxed text-foreground/70">
+      Rahul Reddy started LevelUp Learning and leads it today. He has worked on storytelling and production for brands including the Tata IPL, Canon and TEDx, and he hosts most Forge editions in person. Some press coverage names him Rahul Srinivas, which is the same person. You can find him on Instagram at
+      <a class="underline" href="https://www.instagram.com/rahulsrinivas97/" rel="noopener">@rahulsrinivas97</a>.
+    </p>
+
+    <h2 class="mt-14 text-2xl font-semibold text-foreground">The Forge</h2>
+    <p class="mt-4 leading-relaxed text-foreground/70">
+      Over the last three years the Forge has run 40+ editions across 15+ cities in India and overseas, and 750+ people have attended. Entry is by application and an interview with our team. The programs running now:
+    </p>
+    <ul class="mt-6 space-y-5">
+      {programs.map(([name, text, href]) => (
+        <li>
+          <a class="font-semibold text-foreground underline" href={href}>{name}</a>
+          <p class="mt-1 leading-relaxed text-foreground/70">{text}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6 leading-relaxed text-foreground/70">
+      Reviews from people who attended are on our <a class="underline" href="/reviews/forge">Forge reviews page</a>.
+    </p>
+
+    <h2 class="mt-14 text-2xl font-semibold text-foreground">Company details</h2>
+    <dl class="mt-6 divide-y divide-border/60 border-y border-border/60">
+      {facts.map(([k, v]) => (
+        <div class="grid gap-1 py-4 md:grid-cols-[180px_1fr] md:gap-6">
+          <dt class="text-sm text-foreground/50">{k}</dt>
+          <dd class="text-foreground">{v}</dd>
+        </div>
+      ))}
+    </dl>
+    <p class="mt-6 text-sm text-foreground/50">
+      To reach us, see the <a class="underline" href="/contact">contact page</a>.
+    </p>
+  </main>
+  <SiteFooter client:idle />
+</BaseLayout>

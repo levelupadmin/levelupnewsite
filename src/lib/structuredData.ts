@@ -14,6 +14,23 @@ export const organizationJsonLd = {
   // is a real business have nothing to check unless the legal name is stated,
   // and it is already on /terms, /privacy-policy, /refund-policy and /support.
   legalName: "LevelUp Edu Pvt Ltd",
+  foundingDate: "2021-02-04",
+  founder: {
+    "@type": "Person",
+    name: "Rahul Reddy",
+    alternateName: "Rahul Srinivas",
+    jobTitle: "Founder",
+    sameAs: ["https://www.instagram.com/rahulsrinivas97/"],
+  },
+  identifier: { "@type": "PropertyValue", propertyID: "CIN", value: "U85499TN2021PTC141151" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "7th floor, City Towers, Sir Thyagaraya Rd, T. Nagar",
+    addressLocality: "Chennai",
+    addressRegion: "Tamil Nadu",
+    postalCode: "600017",
+    addressCountry: "IN",
+  },
   url: SITE_URL,
   logo: `${SITE_URL}/favicon.png`,
   description:
