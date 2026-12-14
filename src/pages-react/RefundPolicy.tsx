@@ -241,7 +241,7 @@ const RefundPolicy = () => {
                 <a href="mailto:admin@leveluplearning.in" className="text-primary hover:underline font-medium">admin@leveluplearning.in</a>
               </p>
               <p className="text-sm mt-3">
-                LevelUp Edu Pvt Ltd, Old no.9 New no.17, Seethammal Rd, Seethammal Colony, Alwarpet, Chennai, Tamil Nadu 600018
+                LevelUp Edu Pvt Ltd, Office No. 305, 3rd Floor, Sun Plaza, Gopathy Narayana Rd, Teynampet, Thiru Vi Ka Kudiyiruppu, Teynampet, Chennai, Tamil Nadu 600006
               </p>
             </div>
           </section>

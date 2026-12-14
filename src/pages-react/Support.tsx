@@ -123,7 +123,7 @@ const Support = () => {
             <Link to="/terms" className="text-primary hover:underline">Terms of Service</Link>.
           </p>
           <p className="font-sans-body text-sm text-muted-foreground mt-4">
-            LevelUp Edu Pvt Ltd, Old no.9 New no.17, Seethammal Rd, Alwarpet, Chennai, Tamil Nadu 600018.
+            LevelUp Edu Pvt Ltd, Office No. 305, 3rd Floor, Sun Plaza, Gopathy Narayana Rd, Teynampet, Thiru Vi Ka Kudiyiruppu, Teynampet, Chennai, Tamil Nadu 600006.
           </p>
         </main>
         <Footer />

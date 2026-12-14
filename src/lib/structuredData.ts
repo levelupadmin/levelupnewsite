@@ -25,10 +25,10 @@ export const organizationJsonLd = {
   identifier: { "@type": "PropertyValue", propertyID: "CIN", value: "U85499TN2021PTC141151" },
   address: {
     "@type": "PostalAddress",
-    streetAddress: "7th floor, City Towers, Sir Thyagaraya Rd, T. Nagar",
+    streetAddress: "Office No. 305, 3rd Floor, Sun Plaza, Gopathy Narayana Rd, Thiru Vi Ka Kudiyiruppu, Teynampet",
     addressLocality: "Chennai",
     addressRegion: "Tamil Nadu",
-    postalCode: "600017",
+    postalCode: "600006",
     addressCountry: "IN",
   },
   url: SITE_URL,

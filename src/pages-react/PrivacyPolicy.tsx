@@ -115,8 +115,8 @@ const PrivacyPolicy = () => {
             <h2 className="text-xl font-semibold text-foreground mb-3">1. Scope: who we are and what this covers</h2>
             <p className="mb-3">
               <strong className="text-foreground">Data fiduciary / controller:</strong> LevelUp Edu Pvt Ltd, a private limited company
-              incorporated in India, registered at Old no.9 New no.17, Seethammal Rd, Seethammal Colony, Alwarpet,
-              Chennai, Tamil Nadu 600018. For the purposes of India's Digital Personal Data Protection Act, 2023
+              incorporated in India, registered at Office No. 305, 3rd Floor, Sun Plaza, Gopathy Narayana Rd, Teynampet,
+              Thiru Vi Ka Kudiyiruppu, Teynampet, Chennai, Tamil Nadu 600006. For the purposes of India's Digital Personal Data Protection Act, 2023
               (the "DPDP Act") we are the "Data Fiduciary".
             </p>
             <p>
@@ -338,7 +338,7 @@ const PrivacyPolicy = () => {
             <div className="bg-muted/50 border-l-2 border-primary p-4 rounded">
               <p className="mb-2 text-foreground"><strong>Grievance Officer:</strong> Rahul Reddy</p>
               <p className="mb-2 text-foreground"><strong>Email:</strong> <a href="mailto:admin@leveluplearning.in" className="text-primary hover:underline">admin@leveluplearning.in</a></p>
-              <p className="mb-2 text-foreground"><strong>Postal address:</strong> Old no.9 New no.17, Seethammal Rd, Seethammal Colony, Alwarpet, Chennai, Tamil Nadu 600018</p>
+              <p className="mb-2 text-foreground"><strong>Postal address:</strong> Office No. 305, 3rd Floor, Sun Plaza, Gopathy Narayana Rd, Teynampet, Thiru Vi Ka Kudiyiruppu, Teynampet, Chennai, Tamil Nadu 600006</p>
               <p className="text-sm">We acknowledge grievances within 7 days and resolve them within 30 days. If unresolved, you may escalate to the Data Protection Board of India.</p>
             </div>
           </section>

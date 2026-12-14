@@ -69,11 +69,11 @@ const Footer = () => {
               <span className="block text-xs font-medium uppercase tracking-widest text-primary mb-2">
                 Office
               </span>
-              7th floor, CITY TOWERS,<br />
-              Sir Thyagaraya Rd, next to Kasi Arcade,<br />
-              Drivers Colony, T. Nagar,<br />
-              Chennai, Greater Chennai,<br />
-              Tamil Nadu 600017
+              Office No. 305, 3rd Floor, Sun Plaza,<br />
+              Gopathy Narayana Rd, Teynampet,<br />
+              Thiru Vi Ka Kudiyiruppu,<br />
+              Chennai,<br />
+              Tamil Nadu 600006
             </address>
           </div>
 
